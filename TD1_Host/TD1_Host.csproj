@@ -8,9 +8,7 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.20" />
-    <PackageReference Include="SCSB_Api" Version="0.0.0-dev.2" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
-    <PackageReference Include="TD1_Api" Version="0.0.0-dev.10" />
   </ItemGroup>
 
 </Project>
